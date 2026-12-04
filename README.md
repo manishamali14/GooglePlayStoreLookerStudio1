@@ -43,7 +43,7 @@ I removed 26,863 empty reviews and the duplicate rows. In the end I had 29,692 r
 I converted installs, size and price into numbers and made groups like size range, install range and rating group. I also tagged reviews into themes like bugs, ads and price using keywords.
 
 **4. Blending**
-I joined the reviews with the apps data so I could check sentiment by category and rating. This was the most challenging part of the project. Some app names had special characters in one file but not in the other, so around 70 apps were not matching and the results were incorrect. To fix this, I created a new field that removes spaces and special characters from the names before joining. I also found that Looker Studio was connected to an older copy of my Excel file, and reconnecting it to the correct file fixed the remaining issues.
+I joined the reviews with the apps data so I could check sentiment by category and rating. This was the most challenging part of the project. Some app names had special characters in one file but not in the other, so around 70 apps were not matching and the results were incorrect. To fix this, I created a new field that removes spaces and special characters from the names before joining. I also found that Looker Studio was connected to an older copy of my Excel file, and reconnecting it to the correct file fixed the remaining issues. Later, the blended chart kept showing a system error on the public link, so I saved the joined results as a small summary table in Google Sheets and built the two charts from that table instead. The numbers stayed the same.
 
 **5. Dashboards**
 I made 4 pages with navigation buttons and filters on each page.
