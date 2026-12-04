@@ -28,7 +28,7 @@ I picked Looker Studio for this one because I had only used Power BI till now an
 
 1. Looker Studio (dashboards, calculated fields, filters, blending)
 2. Microsoft Excel and Power Query (data cleaning)
-3. Google Sheets (data source for the blend)
+3. Google Sheets (data source for the dashboard)
 
 
 ## Process
@@ -75,9 +75,9 @@ I made 4 pages with navigation buttons and filters on each page.
 5. Keep updating apps regularly and track review sentiment, not just star ratings.
 
 **Improvements for this project**
-1. Use a proper NLP model for sentiment instead of keyword matching.
-2. Use exact install counts and full update history if available (this data only has ranges and one update date).
-3. Move all data to Google Sheets or BigQuery, because the Excel connector sometimes gave "No dataset access" errors in Looker Studio.
+1. Use an NLP model for review themes instead of keywords.
+2. Use exact installs and full update history if available.
+3. Use BigQuery for bigger data (I moved from Excel to Google Sheets to fix public sharing errors).
 
 
 Thanks for checking out my project!
